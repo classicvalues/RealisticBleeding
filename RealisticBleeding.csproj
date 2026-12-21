@@ -1,193 +1,191 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-    <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
-    <PropertyGroup>
-        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-        <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-        <ProjectGuid>{47FD95C9-BC23-4452-A78C-D272821E8431}</ProjectGuid>
-        <OutputType>Library</OutputType>
-        <AppDesignerFolder>Properties</AppDesignerFolder>
-        <RootNamespace>RealisticBleeding</RootNamespace>
-        <AssemblyName>RealisticBleeding</AssemblyName>
-        <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
-        <FileAlignment>512</FileAlignment>
-    </PropertyGroup>
-    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-        <PlatformTarget>AnyCPU</PlatformTarget>
-        <DebugSymbols>true</DebugSymbols>
-        <DebugType>full</DebugType>
-        <Optimize>false</Optimize>
-        <OutputPath>bin\Debug\</OutputPath>
-        <DefineConstants>DEBUG;TRACE</DefineConstants>
-        <ErrorReport>prompt</ErrorReport>
-        <WarningLevel>4</WarningLevel>
-    </PropertyGroup>
-    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-        <PlatformTarget>AnyCPU</PlatformTarget>
-        <DebugType>pdbonly</DebugType>
-        <Optimize>true</Optimize>
-        <OutputPath>bin\Release\</OutputPath>
-        <DefineConstants>TRACE</DefineConstants>
-        <ErrorReport>prompt</ErrorReport>
-        <WarningLevel>4</WarningLevel>
-    </PropertyGroup>
-    <ItemGroup>
-        <Reference Include="0Harmony, Version=2.1.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\StreamingAssets\Mods\RealisticBleeding\0Harmony.dll</HintPath>
-        </Reference>
-        <Reference Include="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Assembly-CSharp.dll</HintPath>
-        </Reference>
-        <Reference Include="BetterStreamingAssets, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\BetterStreamingAssets.dll</HintPath>
-        </Reference>
-        <Reference Include="DefaultEcs, Version=0.16.1.0, Culture=neutral, PublicKeyToken=0ab8f459261ccb3c">
-          <HintPath>packages\DefaultEcs.0.16.1\lib\netstandard2.0\DefaultEcs.dll</HintPath>
-          <Private>True</Private>
-        </Reference>
-        <Reference Include="mscorlib" />
-        <Reference Include="RainyReignGames.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Collections.dll</HintPath>
-        </Reference>
-        <Reference Include="RainyReignGames.Dismemberment, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Dismemberment.dll</HintPath>
-        </Reference>
-        <Reference Include="RainyReignGames.Expresssions, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Expresssions.dll</HintPath>
-        </Reference>
-        <Reference Include="RainyReignGames.MeshUtilities, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.MeshUtilities.dll</HintPath>
-        </Reference>
-        <Reference Include="RainyReignGames.Reveal, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Reveal.dll</HintPath>
-        </Reference>
-        <Reference Include="System" />
-        <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
-          <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
-          <Private>True</Private>
-        </Reference>
-        <Reference Include="System.Core" />
-        <Reference Include="System.Data" />
-        <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
-          <HintPath>packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
-          <Private>True</Private>
-        </Reference>
-        <Reference Include="System.Numerics" />
-        <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-          <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
-          <Private>True</Private>
-        </Reference>
-        <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-          <HintPath>packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
-          <Private>True</Private>
-        </Reference>
-        <Reference Include="System.Xml" />
-        <Reference Include="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.Addressables.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.RenderPipelines.Universal.Shaders, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.ResourceManager.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.ScriptableBuildPipeline, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.ScriptableBuildPipeline.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.ImageConversionModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.InputLegacyModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.InputModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.InputModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.JSONSerializeModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.UnityWebRequestModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.UnityWebRequestTextureModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
-        </Reference>
-        <Reference Include="chabuk.manikinmono, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\chabuk.manikinmono.dll</HintPath>
-        </Reference>
-        <Reference Include="YamlDotNet, Version=11.0.0.0, Culture=neutral, PublicKeyToken=ec19458f3c15af5e">
-          <HintPath>packages\YamlDotNet.11.2.1\lib\net45\YamlDotNet.dll</HintPath>
-          <Private>True</Private>
-        </Reference>
-    </ItemGroup>
-    <ItemGroup>
-        <Compile Include="BloodMaterial.cs" />
-        <Compile Include="Components\Bleeder.cs" />
-        <Compile Include="Components\BloodDrop.cs" />
-        <Compile Include="Components\DeltaTimeMultiplier.cs" />
-        <Compile Include="Components\DisposeWithCreature.cs" />
-        <Compile Include="Components\LayerMasks.cs" />
-        <Compile Include="Components\Lifetime.cs" />
-        <Compile Include="Components\ShouldUpdate.cs" />
-        <Compile Include="Components\SurfaceCollider.cs" />
-        <Compile Include="Configuration.cs" />
-        <Compile Include="CreatureDespawnHook.cs" />
-        <Compile Include="DisableMaskMipMappingPatch.cs" />
-        <Compile Include="EffectRevealPatches.cs" />
-        <Compile Include="EntryPoint.cs" />
-        <Compile Include="LevelModule.cs" />
-        <Compile Include="Messages\BloodDropHitEnvironmentMessage.cs" />
-        <Compile Include="Messages\BloodDropHitSurfaceMessage.cs" />
-        <Compile Include="MouthBleed.cs" />
-        <Compile Include="NoseBleed.cs" />
-        <Compile Include="Properties\AssemblyInfo.cs" />
-        <Compile Include="MirrorInvertCullingBugPatch.cs" />
-        <Compile Include="Systems\BaseSystem.cs" />
-        <Compile Include="Systems\BleederSystem.cs" />
-        <Compile Include="Systems\BloodDropDrippingSystem.cs" />
-        <Compile Include="Systems\DisposeWithCreatureSystem.cs" />
-        <Compile Include="Systems\FallingBloodDropRenderingSystem.cs" />
-        <Compile Include="Systems\FallingBloodDropSystem.cs" />
-        <Compile Include="Systems\LifetimeSystem.cs" />
-        <Compile Include="Systems\SurfaceBloodDecalSystem.cs" />
-        <Compile Include="Systems\SurfaceBloodDropOptimizationSystem.cs" />
-        <Compile Include="Systems\SurfaceBloodDropPhysicsSystem.cs" />
-        <Compile Include="Systems\SurfaceBloodDropVelocityRandomnessSystem.cs" />
-    </ItemGroup>
-    <ItemGroup>
-      <None Include="packages.config" />
-    </ItemGroup>
-    <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-
-    <Target Name="AfterBuild">
-        <Copy SourceFiles="$(OutputPath)\RealisticBleeding.dll" DestinationFolder="$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\StreamingAssets\Mods\RealisticBleeding" ContinueOnError="true" />
-    </Target>
-
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{47FD95C9-BC23-4452-A78C-D272821E8431}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RealisticBleeding</RootNamespace>
+    <AssemblyName>RealisticBleeding</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony, Version=2.1.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\StreamingAssets\Mods\RealisticBleeding\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="BetterStreamingAssets, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\BetterStreamingAssets.dll</HintPath>
+    </Reference>
+    <Reference Include="DefaultEcs, Version=0.16.1.0, Culture=neutral, PublicKeyToken=0ab8f459261ccb3c">
+      <HintPath>packages\DefaultEcs.0.16.1\lib\netstandard2.0\DefaultEcs.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="mscorlib" />
+    <Reference Include="RainyReignGames.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="RainyReignGames.Dismemberment, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Dismemberment.dll</HintPath>
+    </Reference>
+    <Reference Include="RainyReignGames.Expresssions, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Expresssions.dll</HintPath>
+    </Reference>
+    <Reference Include="RainyReignGames.MeshUtilities, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.MeshUtilities.dll</HintPath>
+    </Reference>
+    <Reference Include="RainyReignGames.Reveal, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\RainyReignGames.Reveal.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
+      <HintPath>packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Shaders, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.ResourceManager.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ScriptableBuildPipeline, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\Unity.ScriptableBuildPipeline.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.InputModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+    </Reference>
+    <Reference Include="chabuk.manikinmono, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <HintPath>$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\Managed\chabuk.manikinmono.dll</HintPath>
+    </Reference>
+    <Reference Include="YamlDotNet, Version=18.0.0.0, Culture=neutral, PublicKeyToken=ec19458f3c15af5e">
+      <HintPath>packages\YamlDotNet.18.1.2\lib\net47\YamlDotNet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BloodMaterial.cs" />
+    <Compile Include="Components\Bleeder.cs" />
+    <Compile Include="Components\BloodDrop.cs" />
+    <Compile Include="Components\DeltaTimeMultiplier.cs" />
+    <Compile Include="Components\DisposeWithCreature.cs" />
+    <Compile Include="Components\LayerMasks.cs" />
+    <Compile Include="Components\Lifetime.cs" />
+    <Compile Include="Components\ShouldUpdate.cs" />
+    <Compile Include="Components\SurfaceCollider.cs" />
+    <Compile Include="Configuration.cs" />
+    <Compile Include="CreatureDespawnHook.cs" />
+    <Compile Include="DisableMaskMipMappingPatch.cs" />
+    <Compile Include="EffectRevealPatches.cs" />
+    <Compile Include="EntryPoint.cs" />
+    <Compile Include="LevelModule.cs" />
+    <Compile Include="Messages\BloodDropHitEnvironmentMessage.cs" />
+    <Compile Include="Messages\BloodDropHitSurfaceMessage.cs" />
+    <Compile Include="MouthBleed.cs" />
+    <Compile Include="NoseBleed.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MirrorInvertCullingBugPatch.cs" />
+    <Compile Include="Systems\BaseSystem.cs" />
+    <Compile Include="Systems\BleederSystem.cs" />
+    <Compile Include="Systems\BloodDropDrippingSystem.cs" />
+    <Compile Include="Systems\DisposeWithCreatureSystem.cs" />
+    <Compile Include="Systems\FallingBloodDropRenderingSystem.cs" />
+    <Compile Include="Systems\FallingBloodDropSystem.cs" />
+    <Compile Include="Systems\LifetimeSystem.cs" />
+    <Compile Include="Systems\SurfaceBloodDecalSystem.cs" />
+    <Compile Include="Systems\SurfaceBloodDropOptimizationSystem.cs" />
+    <Compile Include="Systems\SurfaceBloodDropPhysicsSystem.cs" />
+    <Compile Include="Systems\SurfaceBloodDropVelocityRandomnessSystem.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="AfterBuild">
+    <Copy SourceFiles="$(OutputPath)\RealisticBleeding.dll" DestinationFolder="$(BladeAndSorceryInstallPath)\BladeAndSorcery_Data\StreamingAssets\Mods\RealisticBleeding" ContinueOnError="true" />
+  </Target>
 </Project>
